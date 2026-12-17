@@ -55,11 +55,14 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 | Membre | Contributions |
 |---|---|
 | Amir Meraka | Parties 0, 1 et 2 : présentation, préparation des données et analyse des variables quantitatives. |
-| Roua Cherni | Parties 3, 4 et 5 : variables qualitatives, croisements, tests statistiques et bonus. | | Ensemble | Partie 6 : conclusion et limites, rédaction du README et relecture finale.. |
+| Roua Cherni | Parties 3, 4 et 5 : variables qualitatives, croisements, tests statistiques et bonus. |
+| Ensemble | Partie 6 : conclusion et limites, rédaction du README et relecture finale. |
 
 ## Usage de l'IA
 
 **Roua Cherni :** ChatGPT (OpenAI) a été utilisé pour accompagner l'adaptation et la vérification du code Python, comprendre les méthodes statistiques et corriger ou reformuler les interprétations des parties 3 à 6. Les cellules ont été exécutées et les résultats analysés par l'étudiante, qui a rédigé ses interprétations initiales avant leur correction.
+
+**Amir Meraka :** Claude (Anthropic), pour comprendre des notions (Q-Q plot, choix des tests), corriger des erreurs de code et vérifier des chiffres. Pour les parties 0 à 2, j'ai répondu aux questions de lecture (constats et choix) et Claude a mis ces réponses en phrases, que j'ai relues et validées.
 
 ## Sources
 
