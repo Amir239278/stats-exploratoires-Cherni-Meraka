@@ -54,8 +54,9 @@ Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
 
 | Membre | Contributions |
 |---|---|
-| Amir Meraka | Parties 0, 1 et 2 : présentation, préparation des données et analyse des variables quantitatives. |
-| Roua Cherni | Parties 3, 4 et 5 : variables qualitatives, croisements, tests statistiques et bonus. | | Ensemble | Partie 6 : conclusion et limites, rédaction du README et relecture finale.. |
+| Amir Meraka | Parties 0, 1 et 2 : présentation, préparation et variables quantitatives. |
+| Roua Cherni | Parties 3, 4 et 5 : variables qualitatives, croisements, tests statistiques et bonus. |
+| Ensemble | Partie 6 : conclusion et limites, rédaction du README et relecture finale. |
 
 ## Usage de l'IA
 
